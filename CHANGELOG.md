@@ -5,6 +5,16 @@ All notable changes to `filament-app-version` are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-14
+
+### Changed
+
+- Development: the test helpers read the panel's render hooks in both storage
+  shapes Filament 5 has used (the later one arrived in a 5.x minor and broke
+  every feature test on the highest dependencies); Pint is raised to
+  `^1.32.2` (earlier versions are affected by GHSA-x3fj-vxgr-g763). Nothing
+  changes for consumers.
+
 ## [1.2.0] - 2026-08-14
 
 ### Fixed
@@ -151,7 +161,8 @@ release.
   a published `resolvers` array replaces the package default wholesale — which
   also means a published config pins the chain against future additions to it.
 
-[1.2.0]: https://github.com/vaslv/filament-app-version/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/vaslv/filament-app-version/compare/v1.0.1...v1.1.0
-[1.0.1]: https://github.com/vaslv/filament-app-version/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/vaslv/filament-app-version/releases/tag/v1.0.0
+[1.2.1]: https://github.com/vaslv/filament-app-version/compare/1.2.0...1.2.1
+[1.2.0]: https://github.com/vaslv/filament-app-version/compare/1.1.0...1.2.0
+[1.1.0]: https://github.com/vaslv/filament-app-version/compare/1.0.1...1.1.0
+[1.0.1]: https://github.com/vaslv/filament-app-version/compare/1.0.0...1.0.1
+[1.0.0]: https://github.com/vaslv/filament-app-version/releases/tag/1.0.0
